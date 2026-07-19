@@ -1,0 +1,327 @@
+{
+  "organization": {
+    "name": "بانکداری دیجیتال",
+    "unit": "سازمان داده‌ی بانکداری دیجیتال",
+    "website": "https://bankino.digital/",
+    "logo": "/brand/logo.svg"
+  },
+  "roadmap": {
+    "title": "نقشه راه تحول واحد داده‌ی بانکداری دیجیتال",
+    "period": "مرداد ۱۴۰۵ تا پایان اسفند ۱۴۰۵",
+    "vision": "تا پایان سال ۱۴۰۵، واحد داده باید از یک تیم ارائه‌دهنده‌ی گزارش و زیرساخت، به یک سازمان داده‌ی محصول‌محور (Product-Oriented Data Organization) تبدیل شود که زیرساخت داده‌ی پایدار، مقیاس‌پذیر و قابل اعتماد فراهم می‌کند؛ تمامی تصمیم‌های سازمان بر پایه‌ی KPIهای استاندارد و داده‌های یکپارچه اتخاذ می‌شوند؛ مدل‌های هوش مصنوعی به‌صورت عملیاتی در محصولات بانکداری دیجیتال مورد استفاده قرار می‌گیرند و توسعه‌ی قابلیت‌های داده به شکل مستقل، قابل توسعه و قابل نگهداری انجام می‌شود.",
+    "strategicVision": "واحد داده از یک ارائه‌دهنده‌ی سرویس داخلی به یک سازمان محصول‌محور و ارزش‌آفرین برای کسب‌وکار تبدیل خواهد شد.",
+    "priorities": [
+      {
+        "id": "foundation",
+        "title": "Data Foundation",
+        "description": "ایجاد زیرساخت پایدار و استاندارد داده"
+      },
+      {
+        "id": "analytics",
+        "title": "Trusted Analytics",
+        "description": "ایجاد یک منبع واحد حقیقت (Single Source of Truth)"
+      },
+      {
+        "id": "ai",
+        "title": "AI Enablement",
+        "description": "فراهم کردن زیرساخت لازم برای توسعه و استقرار مدل‌های ML"
+      },
+      {
+        "id": "ops",
+        "title": "Operational Excellence",
+        "description": "افزایش قابلیت اطمینان، مانیتورینگ و خودکارسازی"
+      },
+      {
+        "id": "selfservice",
+        "title": "Self-Service Data",
+        "description": "کاهش وابستگی تیم‌ها و افزایش سرعت توسعه"
+      }
+    ],
+    "phases": [
+      {
+        "id": "now",
+        "title": "now",
+        "subtitle": "ایجاد فونداسیون سازمان داده",
+        "period": "مرداد تا پایان شهریور",
+        "teams": {
+          "platform": {
+            "title": "Data Platform",
+            "theme": "Production Data Foundation",
+            "capabilities": [
+              "راه‌اندازی محیط Production",
+              "استانداردسازی معماری Data Platform",
+              "ایجاد Pipelineهای Oracle → ClickHouse",
+              "ایجاد Data Contractهای اولیه",
+              "آماده‌سازی محیط آموزش مدل",
+              "ایجاد مانیتورینگ اولیه سرویس‌ها",
+              "استقرار MLflow",
+              "ایجاد Registry اولیه مدل‌ها",
+              "آماده‌سازی CI/CD برای Platform"
+            ],
+            "outcome": "زیرساخت داده‌ی قابل اتکا برای تمامی تیم‌ها آماده است. داده‌ی عملیاتی برای Analytics و Applied ML قابل استفاده خواهد بود."
+          },
+          "analytics": {
+            "title": "Analytics",
+            "theme": "Trusted Data Foundation",
+            "capabilities": [
+              "مهاجرت داشبوردهای Oracle به ClickHouse",
+              "استانداردسازی KPIها",
+              "طراحی مدل‌های داده‌ی اصلی بانک",
+              "تعریف Business Metrics",
+              "مستندسازی Data Modelها",
+              "ایجاد Data Dictionary",
+              "ایجاد Semantic Layer اولیه"
+            ],
+            "outcome": "سازمان دارای تعاریف یکپارچه‌ای از داده و شاخص‌ها خواهد بود. اختلاف میان گزارش‌ها حذف می‌شود."
+          },
+          "ml": {
+            "title": "Applied ML",
+            "theme": "ML Foundation",
+            "capabilities": [
+              "انتقال دانش پروژه‌های موجود",
+              "تعریف Taxonomy تراکنش‌ها",
+              "طراحی Datasetها",
+              "طراحی فرآیند Labeling",
+              "تعریف Targetها",
+              "طراحی Featureها",
+              "آماده‌سازی Repositoryها",
+              "طراحی Experiment Framework"
+            ],
+            "outcome": "هر سه پروژه‌ی ML آماده‌ی شروع آموزش مدل خواهند بود."
+          }
+        }
+      },
+      {
+        "id": "next",
+        "title": "next",
+        "subtitle": "توسعه‌ی قابلیت‌های سازمان",
+        "period": "مهر تا پایان آبان",
+        "teams": {
+          "platform": {
+            "title": "Data Platform",
+            "theme": "Platform Enablement",
+            "capabilities": [
+              "Pipeline Factory مبتنی بر YAML",
+              "تکمیل Migration داده‌های اولویت‌دار",
+              "توسعه‌ی Monitoring",
+              "Alerting",
+              "استانداردسازی Data Ingestion",
+              "بهبود امنیت دسترسی",
+              "استانداردسازی Deployment"
+            ],
+            "outcome": "ورود داده به Platform پایدار، خودکار و قابل توسعه خواهد بود."
+          },
+          "analytics": {
+            "title": "Analytics",
+            "theme": "Business Intelligence",
+            "capabilities": [
+              "Customer 360",
+              "داشبوردهای مدیریتی",
+              "Loan Analytics",
+              "Transaction Analytics",
+              "Revenue Analytics",
+              "Marketing Analytics",
+              "طراحی داشبوردهای Executive",
+              "طراحی داشبوردهای Operational"
+            ],
+            "outcome": "مدیران تصویر یکپارچه‌ای از وضعیت کسب‌وکار خواهند داشت."
+          },
+          "ml": {
+            "title": "Applied ML",
+            "theme": "Model Development",
+            "capabilities": [
+              "ساخت Gold Dataset",
+              "آموزش مدل Transaction Enrichment",
+              "آموزش Baseline Scoring",
+              "آموزش Baseline Forecasting",
+              "Feature Engineering",
+              "تحلیل خطا",
+              "انتخاب مدل‌های منتخب"
+            ],
+            "outcome": "اولین نسخه‌ی معتبر مدل‌های ML تولید می‌شود."
+          }
+        }
+      },
+      {
+        "id": "later",
+        "title": "later",
+        "subtitle": "عملیاتی‌سازی و بلوغ سازمان",
+        "period": "آذر تا پایان اسفند",
+        "teams": {
+          "platform": {
+            "title": "Data Platform",
+            "theme": "Intelligent Data Platform",
+            "capabilities": [
+              "Model Serving Platform",
+              "Model API",
+              "Kafka Integration",
+              "Redis Integration",
+              "Real-time Inference",
+              "Observability کامل",
+              "Disaster Recovery",
+              "بهبود SLA",
+              "خودکارسازی عملیات Platform"
+            ],
+            "outcome": "Platform قادر به سرویس‌دهی عملیاتی برای محصولات هوشمند خواهد بود."
+          },
+          "analytics": {
+            "title": "Analytics",
+            "theme": "Advanced Analytics",
+            "capabilities": [
+              "Customer Segmentation",
+              "CLV",
+              "Cohort Analysis",
+              "Corporate Analytics",
+              "Service Portfolio Analytics",
+              "Executive Cockpit",
+              "Data Quality Dashboard",
+              "Predictive Analytics",
+              "AI-assisted Analytics"
+            ],
+            "outcome": "تحلیل‌ها از گزارش‌دهی توصیفی به تحلیل تصمیمیار و پیش‌بینی‌کننده ارتقا پیدا می‌کنند."
+          },
+          "ml": {
+            "title": "Applied ML",
+            "theme": "Operational Machine Learning",
+            "capabilities": [
+              "استقرار Transaction Enrichment",
+              "Shadow Mode برای Scoring",
+              "Forecast API",
+              "Model Monitoring",
+              "Drift Detection",
+              "Model Calibration",
+              "Retraining Strategy",
+              "Pilot عملیاتی"
+            ],
+            "outcome": "نخستین محصولات هوشمند بانک به‌صورت کنترل‌شده وارد محیط عملیاتی خواهند شد."
+          }
+        }
+      }
+    ],
+    "dependencies": [
+      {
+        "dependency": "زیرساخت Production",
+        "owner": "Platform",
+        "consumer": "Analytics + Applied ML"
+      },
+      {
+        "dependency": "Data Contracts",
+        "owner": "Platform",
+        "consumer": "Analytics + Applied ML"
+      },
+      {
+        "dependency": "Data Models",
+        "owner": "Analytics",
+        "consumer": "Applied ML"
+      },
+      {
+        "dependency": "KPIها و Business Metrics",
+        "owner": "Analytics",
+        "consumer": "Applied ML"
+      },
+      {
+        "dependency": "Datasetهای نهایی",
+        "owner": "Platform + Analytics",
+        "consumer": "Applied ML"
+      },
+      {
+        "dependency": "مدل‌های آموزش‌دیده",
+        "owner": "Applied ML",
+        "consumer": "Platform"
+      },
+      {
+        "dependency": "سرویس Model API",
+        "owner": "Platform",
+        "consumer": "محصولات بانک"
+      },
+      {
+        "dependency": "Transaction Enrichment",
+        "owner": "Applied ML",
+        "consumer": "Analytics"
+      },
+      {
+        "dependency": "پایش کیفیت داده",
+        "owner": "Platform",
+        "consumer": "همه‌ی تیم‌ها"
+      }
+    ],
+    "keyOutcomes": {
+      "platform": [
+        "Production Data Platform",
+        "استاندارد واحد Ingestion",
+        "Pipeline Factory",
+        "Model Serving Platform",
+        "Monitoring & Alerting",
+        "End-to-End Data Pipeline"
+      ],
+      "analytics": [
+        "Single Source of Truth",
+        "Data Models",
+        "Executive Dashboard Suite",
+        "Customer 360",
+        "Loan Analytics",
+        "Marketing Analytics",
+        "Data Quality Monitoring"
+      ],
+      "ml": [
+        "Transaction Enrichment v1",
+        "Credit Scoring (Shadow Mode)",
+        "Cashflow Forecasting (Pilot)",
+        "Model Registry",
+        "Monitoring & Retraining Framework"
+      ]
+    },
+    "strategicOutcomes": [
+      "زیرساخت داده به یک Platform پایدار و مقیاس‌پذیر تبدیل شده باشد.",
+      "تمامی تحلیل‌های سازمان بر پایه‌ی مدل‌های داده و KPIهای استاندارد انجام شوند.",
+      "اولین محصولات مبتنی بر یادگیری ماشین به‌صورت عملیاتی در دسترس باشند.",
+      "وابستگی بین تیم‌ها از طریق Data Contractها و قابلیت‌های مشترک کاهش یافته باشد.",
+      "واحد داده از یک ارائه‌دهنده‌ی سرویس داخلی به یک سازمان محصول‌محور و ارزش‌آفرین برای کسب‌وکار تبدیل شده باشد."
+    ]
+  },
+  "ui": {
+    "hero": {
+      "badge": "نقشه راه تحول داده",
+      "title": "نقشه راه تحول سازمان داده",
+      "button": "شروع مطالعه سند",
+      "periodLabel": "بازه:",
+      "strategicVisionTitle": "چشم‌انداز راهبردی",
+      "objectivesTitle": "اهداف کلان",
+      "objectivesDesc": "ارائه‌ی زیرساخت قابل اعتماد و مقیاس‌پذیر برای تمامی تیم‌ها، حذف اختلاف میان گزارش‌ها و استقرار مدل‌های هوشمند در محصولات بانکی."
+    },
+    "sections": {
+      "priorities": "اولویتهای کلان سازمان",
+      "strategicOutcomes": "شاخص موفقیت سازمان (Strategic Outcomes)",
+      "dependencies": "وابستگی‌های کلیدی",
+      "valueFlow": "جریان ارزش (Value Flow)",
+      "keyOutcomes": "خروجی‌های کلیدی تا پایان سال",
+      "capabilities": "قابلیت‌ها (Capabilities)",
+      "outcome": "خروجی نهایی (Outcome)"
+    },
+    "table": {
+      "dependency": "وابستگی",
+      "provider": "مالک (Provider)",
+      "consumer": "مصرف‌کننده (Consumer)"
+    },
+    "footer": {
+      "officialDoc": "سند رسمی نقشه راه تحول واحد داده‌ی",
+      "period": "بازه زمانی مرداد تا اسفند ۱۴۰۵",
+      "websiteBtn": "وب‌سایت",
+      "copyright": "تمامی حقوق محفوظ است."
+    },
+    "sidebar": {
+      "toc": "فهرست محتوا",
+      "periodTitle": "بازه زمانی",
+      "items": {
+        "vision": "چشم‌انداز",
+        "priorities": "اولویتهای کلان",
+        "now": "NOW: فونداسیون",
+        "next": "NEXT: توسعه",
+        "later": "LATER: بلوغ",
+        "dependencies": "وابستگی‌ها",
+        "valueflow": "جریان ارزش",
+        "outcomes": "خروجی‌های کلیدی"
+      }
+    }
+  }
+}

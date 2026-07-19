@@ -1,0 +1,8 @@
+{
+  "name": "نقشه راه داده بانکداری دیجیتال",
+  "description": "برنامه راهبردی و نقشه راه تحول واحد داده بانکداری دیجیتال برای بازه زمانی مرداد تا اسفند ۱۴۰۵",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
