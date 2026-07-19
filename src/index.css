@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+
+  /* Bankino Official Color Palette */
+  --color-primary-01: #1D1D1B;
+  --color-primary-02: #FF8C22;
+  --color-primary-03: #FFFFFF;
+  
+  --color-secondary-01: #4A4A48;
+  --color-secondary-02: #7F838E;
+  --color-secondary-03: #B2B5BB;
+  --color-secondary-04: #E2E4E7;
+  --color-secondary-05: #F8F9F9;
+  
+  --color-bankino-orange: #FF8C22;
+  --color-bankino-dark: #1D1D1B;
+
+  /* Force these colors across standard utilities */
+  --color-orange-50: #FFF7ED;
+  --color-orange-100: #FFEDD5;
+  --color-orange-200: #FED7AA;
+  --color-orange-300: #FDBA74;
+  --color-orange-400: #FB923C;
+  --color-orange-500: #FF8C22;
+  --color-orange-600: #EA580C;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #1D1D1B;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  body {
+    @apply bg-white text-primary-01;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight text-primary-01;
+  }
+
+  p {
+    @apply leading-relaxed text-secondary-01;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-secondary-04 shadow-sm transition-all duration-200;
+  }
+  
+  .bankino-gradient {
+    background: linear-gradient(135deg, #FF8C22 0%, #FF5C00 100%);
+  }
+
+  .prose-rtl {
+    @apply text-right leading-relaxed;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
